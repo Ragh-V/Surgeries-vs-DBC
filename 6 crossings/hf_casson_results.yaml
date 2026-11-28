@@ -1,0 +1,12 @@
+- DT_code: '6_1'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '6_2'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '6_3'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)

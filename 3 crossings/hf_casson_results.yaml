@@ -1,0 +1,5 @@
+- DT_code: '3_1'
+  pass_fail_HF_check: HF obstruction fails
+  CASSON_COMPARISON_RESULTS:
+  - Successfully distinguished by Casson invariants.
+  - 'Computed variants: q=1: 11/36, q=2: 25/36'

@@ -1,0 +1,29 @@
+- DT_code: '7_1'
+  pass_fail_HF_check: HF obstruction fails
+  CASSON_COMPARISON_RESULTS:
+  - Successfully distinguished by Casson invariants.
+  - 'Computed variants: q=1: 19/28'
+- DT_code: '7_2'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '7_3'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '7_4'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '7_5'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '7_6'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '7_7'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)

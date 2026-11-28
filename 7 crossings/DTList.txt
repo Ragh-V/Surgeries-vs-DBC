@@ -1,0 +1,7 @@
+DEFGABC
+FEDGBAC
+EDFGABC
+DFEAGBC
+CEAFGBD
+egdfacb
+dfgacbe

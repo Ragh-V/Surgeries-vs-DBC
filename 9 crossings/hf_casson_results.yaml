@@ -1,0 +1,197 @@
+- DT_code: '9_1'
+  pass_fail_HF_check: HF obstruction fails
+  CASSON_COMPARISON_RESULTS:
+  - Successfully distinguished by Casson invariants.
+  - 'Computed variants: q=1: 23/27'
+- DT_code: '9_2'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_3'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_4'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_5'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_6'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_7'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_8'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_9'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_10'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_11'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_12'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_13'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_14'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_15'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_16'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_17'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_18'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_19'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_20'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_21'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_22'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_23'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_24'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_25'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_26'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_27'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_28'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_29'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_30'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_31'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_32'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_33'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_34'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_35'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_36'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_37'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_38'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_39'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_40'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_41'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_42'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_43'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_44'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_45'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_46'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_47'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_48'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
+- DT_code: '9_49'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)

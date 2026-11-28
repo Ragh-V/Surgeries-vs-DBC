@@ -1,0 +1,4 @@
+- DT_code: '4_1'
+  pass_fail_HF_check: HF obstruction success!
+  CASSON_COMPARISON_RESULTS:
+  - Skipped (HF Success)
